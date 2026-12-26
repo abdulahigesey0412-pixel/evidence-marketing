@@ -5,7 +5,7 @@ description: Audits the marketing of a business that is already running against 
 
 # Marketing audit
 
-**Reads:** the owner’s material, `${CLAUDE_PLUGIN_ROOT}/knowledge/AUDIT_LENS.md`, `${CLAUDE_PLUGIN_ROOT}/knowledge/KNOWLEDGE.md` (sections 1 to 3, 5 and 7 whole; the block for an angle in section 4 when the audit touches it). **Writes:** `work/AUDIT.md`.
+**Reads:** the owner’s material, `${CLAUDE_PLUGIN_ROOT}/knowledge/AUDIT_LENS.md`, `${CLAUDE_PLUGIN_ROOT}/knowledge/KNOWLEDGE.md` (whole). **Writes:** `work/AUDIT.md`.
 
 ## Steps
 

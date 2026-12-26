@@ -8,14 +8,6 @@ Marketing advice from Claude is often fluent and unsourced. This plugin gives Cl
 * **marketing-audit** scores marketing that is already running and ranks what to fix first.
 * **marketing-ideas** makes new ideas and screens them for law, ethics, cost, testability and fit.
 
-## Install
-
-In Claude Code:
-
-```
-/plugin install evidence-marketing --marketplace abdulahigesey0412-pixel/evidence-marketing
-```
-
 ## Try it
 
 * “Do referral rewards really drive growth?”
@@ -24,9 +16,9 @@ In Claude Code:
 
 ## How the evidence was checked
 
-The study covered 45 fields of marketing. AI checkers opened 917 claims at their sources: 639 were confirmed, 198 were overstated, 35 were wrong and 45 could not be checked. Corrections were made before these files were written. The research and the checks were done with Claude, directed by the author. Errors may remain, so open the source before you rely on a claim that matters. The [full edition](https://github.com/abdulahigesey0412-pixel/evidence-marketing) lists the sources behind each citation in `knowledge/SOURCES.md`, and adds a handbook, worksheets and a glossary.
+The study covered 45 fields of marketing. AI checkers opened 917 claims at their sources: 639 were confirmed, 198 were overstated, 35 were wrong and 45 could not be checked. Corrections were made before these files were written. The research and the checks were done with Claude, directed by the author. Errors may remain, so open the source before you rely on a claim that matters. The full edition, in the same GitHub repository, lists the sources behind each citation and adds a block on each field, benchmarks, more checklists, a handbook, worksheets and a glossary.
 
-This is the short edition, made to fit the size limit of Claude’s plugin directory.
+This is the short edition, made for Claude’s plugin directory. It holds the core: the findings with the strongest evidence, seven audit checklists, the test protocol, the idea engine and a short list of famous claims that failed.
 
 ## What it runs, sends and stores
 
