@@ -56,6 +56,7 @@ Put every activity under one stage of the build. Where one activity serves two s
 | Launch | Dated pushes, seasons, events, first customers | 15 |
 | Retention | Welcome, lifecycle email, onboarding, renewal, win back, complaints, reviews | 13, 14 |
 | Measurement | Tags, holdouts, cohorts, stage counts, decision lines | 19 |
+| Giving and volunteers | Donation asks, volunteer appeals, faith or values audiences | 12 |
 | Guards | Ethics, law, register, tools, ownership | 20, 21 |
 
 Then draw the programme’s stage counts as one chain, for example for outreach to organisations: reached → replied (warm) → next step agreed → tryout begun → paid → renewed. Write each step as x of n with its interval (section 5). The step that loses the most people, read with intervals, is the leak (9 T5, A for the arithmetic).

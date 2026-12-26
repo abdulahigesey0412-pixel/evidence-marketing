@@ -24,7 +24,7 @@ In Claude Code:
 
 ## How the evidence was checked
 
-The study covered 45 fields of marketing. AI checkers opened 917 claims at their sources: 639 were confirmed, 198 were overstated, 35 were wrong and 45 could not be checked. Corrections were made before these files were written. The research and the checks were done with Claude, directed by the author. Errors may remain, so open the source before you rely on a claim that matters. `knowledge/SOURCES.md` lists the sources.
+The study covered 45 fields of marketing. AI checkers opened 917 claims at their sources, and corrections were made before these files were written. The full counts are in `knowledge/SOURCES.md`. The research and the checks were done with Claude, directed by the author. Errors may remain, so open the source before you rely on a claim that matters. `knowledge/SOURCES.md` lists the sources.
 
 ## What it runs, sends and stores
 
