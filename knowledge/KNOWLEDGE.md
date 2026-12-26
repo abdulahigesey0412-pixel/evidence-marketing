@@ -207,7 +207,7 @@ Stated plainly. The study’s gap audit was written after the first 25 angles; r
 
 **Techniques that work but carry risk** are recorded in each angle with their risk, never as harmless: extreme anchoring (costs impasses and relationships), revenue only commission (mis selling), deep discounts (ratings tend to fall after a deal), win back contact (can wake a decision to leave), proactive retention contact (raised leaving 6 to 10 percent in one test), social pressure mail (exposes private records), biometric and facial coding pretests (sensitive data), engineered dependence or lock in, and faith or values signals used as badges (can lower perceived quality outside the group) (35, 45, 19, 43, 42, 26).
 
-**Twelve questions only a lawyer can answer** are listed in angle 11, section 4a of its final file: children’s privacy, email address rules, Canadian consent, UK electronic marketing, children’s codes, claims, endorsements, the word “free”, sponsorship, student privacy, AI and data duties.
+**Twelve questions only a lawyer can answer** are listed in the full edition (angle 11, section 4a). They cover: children’s privacy, email address rules, Canadian consent, UK electronic marketing, children’s codes, claims, endorsements, the word “free”, sponsorship, student privacy, AI and data duties.
 
 ---
 

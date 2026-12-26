@@ -12,8 +12,7 @@ Part of the marketing knowledge base, written 22 December 2026 from the checked 
 3. The screens: laws, ethics and law, cost, testability, transfer
 4. Ranking the survivors
 5. Moving the best into a test
-6. Twenty worked examples
-7. The idea card
+6. The idea card
 
 ---
 
@@ -127,7 +126,7 @@ Each row gives the angle’s first ranked technique (T1) first, then one or two 
 
 **Random crossing, when stuck:** pick two angle numbers from 1 to 45 (skip 13; treat 5 and 6 as one), take the first technique of each row, and write three ideas that join them. Keep only ideas that pass section 3.
 
-### 2.4 Prompts by problem
+### 2.3 Prompts by problem
 
 Five problems cover most marketing work. For each, the prompts most likely to produce a supported idea.
 
@@ -139,7 +138,7 @@ Five problems cover most marketing work. For each, the prompts most likely to pr
 | **An institution will not sign** | Is the tryout bounded with the next step written first (7 T1)? Does the champion have a packet and the question “who decides, and when do they next meet?” (7 T3)? Are users won first and the plan priced from their seats (27 T2)? Is the second year planned on day one (34 T1)? Is “do nothing” priced (32 T7)? |
 | **We cannot tell what works** | Is every door tagged (9 T1)? Is a group held back (9 T4)? Can the channel be switched off for two weeks (9 T3)? Are counts read against noise (9 T2)? Is the line written before the test (22 T1)? |
 
-### 2.5 Inversions: turn what wastes money into ideas
+### 2.4 Inversions: turn what wastes money into ideas
 
 Take a common practice the evidence rules out and write the opposite as an idea.
 
@@ -270,7 +269,7 @@ Then order by angle 24’s step 5a (a rule chosen by the study): a bet another d
 4. **Run it once, with fresh people, and read it by the line written before it ran.** Never move a line after a result (24 section 6, guards).
 5. **Log it** in the test log, win or lose (41 T1).
 
-## 7. The idea card
+## 6. The idea card
 
 Fill one per idea; keep every card, including those dropped.
 

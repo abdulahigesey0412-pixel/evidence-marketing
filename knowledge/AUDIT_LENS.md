@@ -9,7 +9,7 @@ Part of the marketing knowledge base, written 22 December 2026 from the checked 
 **Contents**
 1. How to run an audit, in six steps
 2. The scoring rule
-3. The scored checklists: seven core areas (3, 4, 7, 8, 14, 19 and 20). The other fourteen areas, and section 6 on benchmarks, are in the full edition; numbers are kept so that the two match
+3. The scored checklists: eight core areas (3, 4, 7, 8, 12, 14, 19 and 20). The other thirteen areas, and section 6 on benchmarks, are in the full edition; numbers are kept so that the two match
 4. Red flags that waste money
 5. Reading the programme’s own numbers: the decision rule card
 7. Honest effect sizes, for estimating what a fix can gain
@@ -28,13 +28,13 @@ Ask for everything that exists; judge nothing yet. Write each figure as a count,
 |---|---|---|
 | The plan, if any | Choices, bets, lines set in advance, owners, budget, review dates | Area 19; were lines written before results (24 T1, A for design) |
 | Every list | Source, date gathered, how each address entered, consent or legal basis, country, size, kind (customer, warm, cold) | Area 20; warm and cold must be counted apart (22 section 9, Step 4) |
-| Every sequence and campaign | Steps, timing, wording, sender domain, sends, bounces, complaints, unsubscribes, replies sorted by kind (warm, not now, no, out of office), next steps agreed, tryouts, sales | Areas 6, 13, 19 |
+| Every sequence and campaign | Steps, timing, wording, sender domain, sends, bounces, complaints, unsubscribes, replies sorted by kind (warm, not now, no, out of office), next steps agreed, tryouts, sales | Area 19 |
 | Every offer and price ever quoted | Wording, price, terms, trial length, how a trial ends | Area 4; one price a year (23 T7, B) |
-| Every page, packet, deck and template | The text as sent or shown | Areas 3, 9, 20 (claims need proof on file, 11 T3, A) |
+| Every page, packet, deck and template | The text as sent or shown | Areas 3, 20 (claims need proof on file, 11 T3, A) |
 | The contact register | One place where every contact and send is logged; duplicate or missed follow ups | One place for every contact (24 T9, B) |
 | Tags and first source records | Link codes, “how did you hear” answers, share of “unknown” | Area 19 (9 T1, A as the makers’ stated requirement) |
 | Partner and channel terms | Shares, fees, who owns the customer, exclusivity, what one sale leaves | What one sale leaves (28 T1, A for terms) |
-| Pipeline history | Every deal with dated stages defined by what the buyer did | Areas 9, 10 (35 T8, C to E) |
+| Pipeline history | Every deal with dated stages defined by what the buyer did | Stage counts, step 2 (35 T8, C to E) |
 | Retention data | Start date and active dates per customer or account; renewals; lapses with reasons | Area 14 (19 T1, A as arithmetic) |
 | Reviews, references, testimonials | Where, how asked, written leave, rewards | Areas 14, 20 |
 | Hours and money spent | Per activity, per month | Section 8 (cost of each fix) |
@@ -55,13 +55,14 @@ Put every activity under one stage of the build. Where one activity serves two s
 | Launch | Dated pushes, seasons, events, first customers | None here: use `TEST_PROTOCOL.md` |
 | Retention | Welcome, lifecycle email, onboarding, renewal, win back, complaints, reviews | 14 |
 | Measurement | Tags, holdouts, cohorts, stage counts, decision lines | 19 |
+| Giving and volunteers | Donation asks, volunteer appeals, faith or values audiences | 12 |
 | Guards | Ethics, law, register, tools, ownership | 20 |
 
 Then draw the programme’s stage counts as one chain, for example for outreach to organisations: reached → replied (warm) → next step agreed → tryout begun → paid → renewed. Write each step as x of n with its interval (section 5). The step that loses the most people, read with intervals, is the leak (9 T5, A for the arithmetic).
 
 ### Step 3. Score
 
-Answer every checklist item in the areas the programme touches: **Yes** (true, and there is evidence on file), **No**, or **Not applicable**. “Partly” is scored No, with a note of what is missing. Score by the rule in section 2. Items marked **G** are gates (law and ethics floors): any No goes straight to the top of the fix list, whatever the score.
+Answer every checklist item in the areas the programme touches: **Yes** (true, and there is evidence on file), **No**, **Not applicable**, or **Not seen** (you were not shown enough to judge: list it and leave it out of both sums). “Partly” is scored No, with a note of what is missing. Score by the rule in section 2. Items marked **G** are gates (law and ethics floors): any No goes straight to the top of the fix list, whatever the score.
 
 ### Step 4. Read the programme’s own numbers
 
@@ -81,7 +82,7 @@ Use the template in section 9. Every finding carries its citation and grade; eve
 
 * Each item carries a weight from the grade of its evidence: **A = 3, B = 2, C, D or E = 1.** Where an item cites two grades, use the higher one only if that grade covers the item’s main claim; otherwise the lower.
 * Items graded only by a rule (a decision rule, a rule of this lens, or an official rule on an item not marked G) carry weight 1; this too is the lens’s choice.
-* **Area score = (sum of weights of items answered Yes) ÷ (sum of weights of items that apply).** Report it beside the plain count, for example “Area 7: 14 of 23 weighted points; 6 of 11 items”.
+* **Area score = (sum of weights of items answered Yes) ÷ (sum of weights of items answered Yes or No).** If there are none, write “not scored”. Report it beside the plain count, for example “Area 7: 14 of 21 weighted points; 6 of 10 items”.
 * **Bands:** 0.80 or more, strong; 0.50 to 0.79, working with gaps; under 0.50, weak. These bands are this lens’s choice.
 * The score is a full count of a checklist, not a sample, so it carries no interval. It describes the programme against the evidence; it predicts nothing on its own.
 * **Gates (G)** are not weighted. Each failed gate is listed by name at the top of the report.
@@ -158,6 +159,27 @@ Ambassador and champion programmes: no measured evaluation of them as a growth e
 | 8.5 | Is every sales conversation judged by whether it ends in an agreed, dated next step? | Next step as the unit; talk ratios only a warning light | C (35 T7) | “Good call” with no next step |
 | 8.6 | Is “how did you hear of us?” asked once at the first act, in random order, with “someone sent it to me” and “I do not remember”, and read beside the tags? | About half answer; answers and tags each miss what the other sees | C, D, B (9 T6) | Taking either source as the truth |
 | 8.7 | Is there an answer bank, so every question gets the same correct answer the same day? | Consistent responsiveness was worth more to renewal than a discount in one firm’s calculations | B (34 T4) | Each enquiry answered from scratch |
+
+### Area 12. Nonprofit, faith and values audiences, social marketing and giving
+
+| No. | Question | Good looks like, with evidence | Grade, cite | Usual failure |
+|---|---|---|---|---|
+| 12.1 | Is the ask one easy act, ready to do the moment someone agrees, rather than a habit or a belief? | Voluntary adoption campaigns changed behaviour of about 5 percentage points of a population | B (26 T1) | “Raise awareness” as the goal |
+| 12.2 | Was the plan scored against the six marks of social marketing (behaviour, audience research, segmentation, exchange, help beyond a message, competition), launching at 4 or more? | Studies using more criteria more often reported behaviour change | B (26 T3) | Exchange and competition left blank |
+| 12.3 | Does the programme enter through the community’s own weekly institution as its companion, never its rival? | The community’s weekly institution is the largest existing channel; untested as a marketing route | A for size, C, B (29 T1) | Positioning against the community’s own class or service |
+| 12.4 | Are audiences segmented by where the need is met now (and by generation, language and practice), not by ethnicity or country culture scores? | Country explains a small share of individual values | B (29 T2); A and B (10 T4) | Culture score segments |
+| 12.5 | Where the audience is mixed, is faith or values the content, never a badge, and was any signal tested on outsiders? | A religious symbol lowered perceived quality among the less religious in one small experiment | A, small, one replication (26 T7) | A badge on every page |
+| 12.6 **G** | Are sacred figures and texts kept out of selling devices, with the bar raised in festival seasons? | The regulator’s rule against offending religious belief | A, regulator’s rule (10 T6) | Scripture as a hook |
+| 12.7 | Are adults sent one small act a week in three short parts (a reason, the act, a kind word), at no more than about three short touches a week? | Home activities up 0.22 to 0.34 SD; five a week raised opting out 2.9 points with no gain; one a week helped the weakest least | A for the designs (26 T2) | Daily messages; or a single weekly blast |
+| 12.8 | Are volunteers asked in person by someone inside the community, for a bounded task with everything prepared? | 41.0 percent of volunteers started because they were asked, 40.8 percent approached on their own; an association only, not proof that asking adds volunteers | A, descriptive (26 T5) | Open appeals for help |
+| 12.9 | Are giving asks personal, one at a time, through people who know the giver, easy to decline, never repeated after a no? | Personal asks by peers raised giving; easy decline cut only small pressured gifts | A and B (8 T1, T2) | Public asking; repeated asks |
+| 12.10 | Do suggested amounts equal real, countable things from the ledger, at most three, none raised to anchor? | Suggestions above the usual gift raised the mean and lowered participation | B and A (8 T3) | “$50 gives a child a year” with no ledger behind it |
+| 12.11 | Is the second gift planned from day one: thanks within days, a note at the first milestone, renewal a year later as a choice, a ledger per giver? | New donor retention 14.8 percent, repeat 45.4 (FEP Q3 2026); staff thank you calls a precise null | A as base rates, B (8 T5) | Generic thanks, then silence |
+| 12.12 | Are counts of what the work did reported to serious and repeat givers only? | Effectiveness information helped large prior donors, slightly lowered small donors’ giving | B (8 T4) | Statistics to casual givers |
+| 12.13 | Is “someone covers the costs” said only if true and only to committed givers, and a match offered only if real (1:1 enough)? | Overhead covered raised giving in one large test, did nothing or harm for weakly committed donors; 2:1 and 3:1 raised no more than 1:1 | A and B (8 T6, T7) | “Triple your gift” with no real matcher |
+| 12.14 **G** | Are giving labels (tax deductible, religious obligation categories such as zakāh) used only where true for the receiving entity? | False labels are false claims | Ruled out (8) | “Tax deductible” from a company |
+| 12.15 **G** | Are named, pictured children, guilt, shame and “how common the problem is” campaigns absent? | Identifiable victim near zero after bias correction; norm campaigns can teach the norm they oppose | B and ruled out (8; 26) | A child’s face to move money |
+| 12.16 | Is a festival treated as a routine at fixed hours, with one invitation, no countdown, and buyers’ decision dates met before it? | Institutions decide before the season; giving and attention come inside it | A and D (29 T4); B and C (5 and 6 T3) | Countdowns to the holiest days |
 
 ### Area 14. Retention, renewal, win back, complaints and reviews
 

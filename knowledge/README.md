@@ -38,4 +38,4 @@ Every go or stop line in these files is a decision rule chosen by the study and 
 
 ## One honest note
 
-This is the short edition. The list of sources behind each citation, the block on each field, the benchmarks, fourteen more audit checklists, the full list of myths, the handbook, the worksheets, the glossary and the log of the last check are in the full edition on GitHub, under the same name
+This is the short edition. The list of sources behind each citation, the block on each field, the benchmarks, thirteen more audit checklists, the full list of myths, the handbook, the worksheets, the glossary and the log of the last check are in the full edition on GitHub, under the same name.
