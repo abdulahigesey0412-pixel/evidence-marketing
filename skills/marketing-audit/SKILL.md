@@ -12,7 +12,7 @@ description: Audits the marketing of a business that is already running against 
 1. **Gather.** Ask once, with the list in `${CLAUDE_PLUGIN_ROOT}/knowledge/AUDIT_LENS.md` section 1, step 1: the plan, offers and prices, pages and messages, counts by stage, money and hours spent, partners, retention, reviews. Ask for counts and texts, with customer details removed. With no material, stop here: there is nothing to audit.
 2. **Map** each activity to its stage and open only the checklists in section 3 that it touches. Area 20 (ethics, law and trust) is always opened.
 3. **Score** each item by the rule in section 2, with the evidence seen and the citation. What was never recorded is written “not recorded”, which is itself a finding.
-4. **Read their own numbers** by section 5: “x of n” with its interval from `python3 "${CLAUDE_PLUGIN_ROOT}/tools/lines.py"`, never a bare percent.
+4. **Read their own numbers** by section 5: “x of n” with its interval worked from `${CLAUDE_PLUGIN_ROOT}/knowledge/LINE_ARITHMETIC.md`, never a bare percent.
 5. **Look for waste** with the red flags in section 4.
 6. **Rank** by section 8: gates first (law, consent, truth), waste second, then gain against cost, using the honest effect sizes in section 7.
 7. **Name the weakest thing** and start there: who it is for; rivals, buyers and rules; what one sale leaves; the offer or message; tests with lines written first; what customers read and the delivery; keeping customers.

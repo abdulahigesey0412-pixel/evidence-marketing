@@ -19,7 +19,7 @@ description: Makes and screens new marketing ideas from the evidence, by crossin
    4. **Testability:** can enough people be reached to meet a line?
    5. **Transfer:** does evidence from its home market reach this one? If poorly, halve the confidence.
 5. Rank the survivors by section 4 and keep three to five.
-6. Write each on the idea card (section 7): the idea in a sentence, the techniques it joins with their grades, the grade of its weaker part, what is untested, and the cheapest test from `${CLAUDE_PLUGIN_ROOT}/knowledge/TEST_PROTOCOL.md` with counts from `python3 "${CLAUDE_PLUGIN_ROOT}/tools/lines.py"`. The one act tests in `${CLAUDE_PLUGIN_ROOT}/knowledge/IDEA_ENGINE.md` may be used too. If no count can show a stop, say so: call the stop a judgement, or fix one thing and repeat.
+6. Write each on the idea card (section 7): the idea in a sentence, the techniques it joins with their grades, the grade of its weaker part, what is untested, and the cheapest test from `${CLAUDE_PLUGIN_ROOT}/knowledge/TEST_PROTOCOL.md` with counts from `${CLAUDE_PLUGIN_ROOT}/knowledge/LINE_ARITHMETIC.md`. The one act tests in `${CLAUDE_PLUGIN_ROOT}/knowledge/IDEA_ENGINE.md` may be used too. If no count can show a stop, say so: call the stop a judgement, or fix one thing and repeat.
 7. Say which to try first and why, and list what was dropped at which screen. If the person says yes to one, write the belief, the people, the costly action and the go and stop counts before anything runs.
 
 ## Never

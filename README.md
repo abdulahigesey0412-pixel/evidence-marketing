@@ -28,7 +28,7 @@ The study covered 45 fields of marketing. AI checkers opened 917 claims at their
 
 ## What it runs, sends and stores
 
-One Python script, `tools/lines.py`, does arithmetic on your computer with no outside packages. The plugin has no hooks and no servers, collects nothing and sends nothing. Claude may search the web if you ask it to. An audit or a list of ideas is saved as a file in your own working folder.
+The plugin is text only: no scripts, no hooks and no servers. It collects nothing and sends nothing. Claude may search the web if you ask it to. An audit or a list of ideas is saved as a file in your own working folder.
 
 It gives no legal or tax rulings.
 
