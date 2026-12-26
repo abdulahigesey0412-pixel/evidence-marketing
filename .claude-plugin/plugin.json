@@ -1,0 +1,17 @@
+{
+  "name": "evidence-marketing",
+  "version": "0.1.0",
+  "description": "Answers marketing questions, audits existing marketing and screens new ideas from a bundled knowledge base in which every claim carries a grade and a source.",
+  "author": {
+    "name": "Abdulahi Gesey"
+  },
+  "keywords": [
+    "marketing",
+    "evidence",
+    "nonprofit",
+    "small business",
+    "audit"
+  ],
+  "license": "MIT",
+  "repository": "https://github.com/abdulahigesey0412-pixel/evidence-marketing"
+}
