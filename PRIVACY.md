@@ -6,4 +6,4 @@ This plugin is text that Claude reads. It has no server, no scripts and no track
 * **What it writes:** an audit or list of ideas, saved in your own folder. It is told never to copy customer details into them.
 * **Where it goes:** your conversation is handled by Claude under your own agreement with Anthropic. If you ask for a web search, the search terms leave your computer.
 
-Questions: open an issue at https://github.com/abdulahigesey0412-pixel/evidence-marketing/issues
+Questions: open an issue on this plugin’s GitHub page, linked from its directory listing.
