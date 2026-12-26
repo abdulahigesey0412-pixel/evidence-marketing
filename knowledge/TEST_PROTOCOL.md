@@ -1,6 +1,6 @@
 # The test protocol: how to test any concept before spending money
 
-Built 22 December 2026 from the study’s checked digests, chiefly angle 22 (market research methods) and its section 9, with the tests named by angles 1, 9, 11, 15, 17, 19, 21, 24, 25, 28, 30, 32, 34, 35, 36, 40 and 41. General, for any product, B2B or B2C. Use with HANDBOOK.md and the worksheets.
+Built 22 December 2026 from the study’s checked digests, chiefly angle 22 (market research methods) and its section 9, with the tests named by angles 1, 9, 11, 15, 17, 19, 21, 24, 25, 28, 30, 32, 34, 35, 36, 40 and 41. General, for any product, B2B or B2C. Use with the handbook (full edition) and the worksheets.
 
 **Every go, stop and neither line in this file is a decision rule chosen by the study, set to be strict. None is a finding from a source.** The sample sizes for interviews and watched use rest on tested studies (22 T3; 22 T4); the lines do not. Replace each floor with the rate your own economics need where you can.
 
@@ -48,7 +48,7 @@ Adults as respondents; say what the research is for; no money taken for anything
 
 ## Part 2. The order of tests
 
-Run them in this order for a new concept. Fresh people at each step. Test numbers match the references in HANDBOOK.md.
+Run them in this order for a new concept. Fresh people at each step. Test numbers match the handbook in the full edition.
 
 | Order | Test | It can show | It cannot show | Sample (B2C) | Sample (B2B) | Time |
 |---|---|---|---|---|---|---|
@@ -74,7 +74,7 @@ Tests used inside particular steps: 5 (hand carried launch), 8 (seeding and part
 
 ### Test 0. Decision sheet and dark pattern walk through
 
-* **Decision sheet** (22 §9, Step 0; worksheet 01, Part A): the concept in one sentence; the three riskiest beliefs, each “At least X of Y [named kind of person] will Z by [date]”, X set from the economics; what you do if met, missed, between. Go: the sheet exists and the owner agrees the lines.
+* **Decision sheet** (22 §9, Step 0; full edition, worksheet 01, Part A): the concept in one sentence; the three riskiest beliefs, each “At least X of Y [named kind of person] will Z by [date]”, X set from the economics; what you do if met, missed, between. Go: the sheet exists and the owner agrees the lines.
 * **Walk through** (11, one test): five strangers use every screen and email; each prompt scored on four symmetry checks (a “No” as short, as visible, as final, with no steering words); felt freedom 1 to 7 recorded as a description until 30 or more have answered. **Go:** zero failed checks. **Stop and fix:** any failed check.
 * **Ethics:** this test is the ethics. A design audit for a client is never sold as legal advice.
 

@@ -8,7 +8,7 @@ Part of the marketing knowledge base. Built 22 December 2026 from the checked di
 * **Citation:** (17 T1, A) means angle 17, technique 1, grade A. “Check F” means a checker corrected the number and the corrected figure is the one shown.
 * **Grades:** A tested and read in full; B tested, known in part; C practitioner or vendor with numbers; D opinion or reasoning; E one person’s claim. “Rule” is a platform’s or regulator’s own text.
 * **The caution column matters most.** A number travels only as far as its sample: one firm, one country, one decade, one kind of product. Angle 9 found published advertising estimates a sixth to a tenth of their real size in unselected data; treat every published or vendor benchmark as an **upper bound** unless it comes from a randomised test on a population like yours.
-* **Effect sizes in plain words:** see GLOSSARY.md for d, r, g, elasticity, odds ratio, SD, adjusted Wald and the rest.
+* **Effect sizes in plain words:** the glossary in the full edition explains d, r, g, elasticity, odds ratio, SD and adjusted Wald.
 
 ## Contents
 

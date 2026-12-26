@@ -24,7 +24,9 @@ In Claude Code:
 
 ## How the evidence was checked
 
-The study covered 45 fields of marketing. AI checkers opened 917 claims at their sources: 639 were confirmed, 198 were overstated, 35 were wrong and 45 could not be checked. Corrections were made before these files were written. The research and the checks were done with Claude, directed by the author. Errors may remain, so open the source before you rely on a claim that matters. `knowledge/SOURCES.md` lists the sources.
+The study covered 45 fields of marketing. AI checkers opened 917 claims at their sources: 639 were confirmed, 198 were overstated, 35 were wrong and 45 could not be checked. Corrections were made before these files were written. The research and the checks were done with Claude, directed by the author. Errors may remain, so open the source before you rely on a claim that matters. The [full edition](https://github.com/abdulahigesey0412-pixel/evidence-marketing) lists the sources behind each citation in `knowledge/SOURCES.md`, and adds a handbook, worksheets and a glossary.
+
+This is the short edition, made to fit the size limit of Claude’s plugin directory.
 
 ## What it runs, sends and stores
 

@@ -1,7 +1,7 @@
 {
   "name": "evidence-marketing",
   "version": "0.1.1",
-  "description": "Answers marketing questions, audits existing marketing and screens new ideas from a bundled knowledge base in which every claim carries a grade and a source.",
+  "description": "Answers marketing questions, audits existing marketing and screens new ideas from a bundled knowledge base in which every claim carries a grade and a citation.",
   "author": {
     "name": "Abdulahi Gesey"
   },

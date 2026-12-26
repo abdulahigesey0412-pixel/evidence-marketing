@@ -7,7 +7,7 @@
     {
       "name": "evidence-marketing",
       "source": "./",
-      "description": "Answers marketing questions, audits existing marketing and screens new ideas from a bundled knowledge base in which every claim carries a grade and a source."
+      "description": "Answers marketing questions, audits existing marketing and screens new ideas from a bundled knowledge base in which every claim carries a grade and a citation."
     }
   ]
 }

@@ -1,6 +1,6 @@
 # The marketing knowledge base
 
-A general, checked marketing knowledge base, made on 22 December 2026 from a study of 45 fields of marketing (digital, B2B, B2C, sales, brand, pricing, research, retention, nonprofit, local and more). AI checkers, separate from the AI readers who made each claim, opened 917 claims at their sources: 639 were confirmed, 198 overstated, 35 wrong and 45 not checkable, and every correction went into the final rankings before these files were written. Then about 3,200 claims in these files were checked again by an AI checker that did not write them, and 285 were fixed (`CHECK_LOG.md`).
+A general, checked marketing knowledge base, made on 22 December 2026 from a study of 45 fields of marketing (digital, B2B, B2C, sales, brand, pricing, research, retention, nonprofit, local and more). AI checkers, separate from the AI readers who made each claim, opened 917 claims at their sources: 639 were confirmed, 198 overstated, 35 wrong and 45 not checkable, and every correction went into the final rankings before these files were written. Then about 3,200 claims in these files were checked again by an AI checker that did not write them, and 285 were fixed.
 
 It is not about any one business. It is the evidence a plan draws on. The skill `marketing-lens` reads it for you.
 
@@ -9,17 +9,11 @@ It is not about any one business. It is the evidence a plan draws on. The skill 
 | The job | Open |
 |---|---|
 | Think like an evidence led marketer; always first | `KNOWLEDGE.md` |
-| The strongest techniques across all of marketing, ranked | `THE_BEST.md` |
-| A problem in your own words (“people say yes and do not book”) | `INDEX.md` |
-| From a blank page to a running programme, B2B or B2C | `HANDBOOK.md`, with `worksheets/00` to `10` |
-| Plan and judge a test, with go and stop lines | `TEST_PROTOCOL.md` |
+| Plan and judge a test, with go and stop lines | `TEST_PROTOCOL.md`, with `LINE_ARITHMETIC.md` |
 | Audit something already running | `AUDIT_LENS.md` |
 | New ideas, screened | `IDEA_ENGINE.md` |
 | Is a famous claim true? | `MYTHS.md` |
 | A number to compare with | `BENCHMARKS.md` |
-| A word you do not know | `GLOSSARY.md` |
-| What the second check changed | `CHECK_LOG.md` |
-| Which studies stand behind a citation | `SOURCES.md` |
 
 ## How to read a grade
 
@@ -45,4 +39,4 @@ Every go or stop line in these files is a decision rule chosen by the study and 
 
 ## One honest note
 
-The study’s own ranking files, digests and checkers’ logs are **not in this plugin**. `SOURCES.md` lists the techniques and the sources that each citation refers to, and `CHECK_LOG.md` says what the final check of these files changed.
+This is the short edition. The list of sources behind each citation, the handbook, the worksheets, the glossary and the log of the last check are in the full edition: https://github.com/abdulahigesey0412-pixel/evidence-marketing

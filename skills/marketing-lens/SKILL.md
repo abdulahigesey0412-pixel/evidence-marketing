@@ -14,13 +14,11 @@ Answer from `${CLAUDE_PLUGIN_ROOT}/knowledge/`. Search the web only when the fil
 
 | The question | Open |
 |---|---|
-| A problem in the person’s own words (“people say yes and do not book”) | `${CLAUDE_PLUGIN_ROOT}/knowledge/INDEX.md` |
-| What works best | `${CLAUDE_PLUGIN_ROOT}/knowledge/THE_BEST.md` |
-| How to do it from a blank page | `${CLAUDE_PLUGIN_ROOT}/knowledge/HANDBOOK.md` and `${CLAUDE_PLUGIN_ROOT}/knowledge/worksheets/` |
+| A problem in the person’s own words, what works best, or where to begin | The matching block in section 4 of `${CLAUDE_PLUGIN_ROOT}/knowledge/KNOWLEDGE.md` |
 | How to test it | `${CLAUDE_PLUGIN_ROOT}/knowledge/TEST_PROTOCOL.md` |
 | Is this famous claim true? | `${CLAUDE_PLUGIN_ROOT}/knowledge/MYTHS.md` |
 | A number to compare with | `${CLAUDE_PLUGIN_ROOT}/knowledge/BENCHMARKS.md` |
-| A word | `${CLAUDE_PLUGIN_ROOT}/knowledge/GLOSSARY.md` |
+| Go and stop counts for “x of n” | `${CLAUDE_PLUGIN_ROOT}/knowledge/LINE_ARITHMETIC.md` |
 
 3. If `PLAN.md` exists, answer for that business and that place.
 4. Give the answer first, in plain words. Then the evidence, each claim with its citation and grade, for example (22 T2, A). Then the risk, the cheapest test with its line, and what is not known.
@@ -33,4 +31,4 @@ Answer from `${CLAUDE_PLUGIN_ROOT}/knowledge/`. Search the web only when the fil
 * Call a go or stop line a finding. Each is a decision rule chosen by the study.
 * Recommend pressure, a rewarded review, a hidden payment or a message to someone who has not agreed.
 * Rule on law or tax. Describe the rule and write the question.
-* Pretend to have opened the full study: its rankings and working notes are not in this plugin. `${CLAUDE_PLUGIN_ROOT}/knowledge/SOURCES.md` lists the techniques and the studies behind each citation.
+* Pretend to have opened the full study or its source list: neither is in this edition. If someone wants the study behind a citation, point them to `SOURCES.md` in the full edition: https://github.com/abdulahigesey0412-pixel/evidence-marketing/blob/main/knowledge/SOURCES.md

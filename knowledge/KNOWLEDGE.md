@@ -1,8 +1,8 @@
 # Knowledge: the marketing expert’s primer
 
-> **In this plugin:** citations such as (22 T2, A) name the angle, the technique and the grade in the full study. The study’s ranking files are not in the plugin; `SOURCES.md` in this folder lists every technique and the studies behind each angle. To keep a long job in mind, read sections 1 to 3, 5 and 7 whole and open an angle’s block in section 4 when a step touches it.
+> **In this plugin:** citations such as (22 T2, A) name the angle, the technique and the grade in the full study. The study’s ranking files are not in the plugin; `SOURCES.md` in the full edition (https://github.com/abdulahigesey0412-pixel/evidence-marketing) lists every technique and the studies behind each angle. To keep a long job in mind, read sections 1 to 3, 5 and 7 whole and open an angle’s block in section 4 when a step touches it.
 
-22 December 2026. Built only from the checked digests of a marketing study of 45 fields, which were themselves drawn from the study’s final, checked rankings (techniques and sources listed in `SOURCES.md`). No new source was read for this file. It is general: for any product, company and market, business to business (B2B) and business to consumer (B2C).
+22 December 2026. Built only from the checked digests of a marketing study of 45 fields, which were themselves drawn from the study’s final, checked rankings (techniques and sources listed in `SOURCES.md`, full edition). No new source was read for this file. It is general: for any product, company and market, business to business (B2B) and business to consumer (B2C).
 
 ---
 
@@ -110,7 +110,7 @@ These are the decision habits the evidence supports. Each is a reflex: the first
 
 ## 4. The field, angle by angle
 
-One block for each of the study’s 45 angles (the study’s map of 45 angles, listed in `SOURCES.md` rows 1 to 45; angles 5 and 6 share one final file). Each gives what the angle is, what works with grades, what does not, one benchmark with its source, one example, and where B2B and B2C differ. Examples marked “(illustration)” are invented to show a recipe; the rest come from the final files. Each angle’s own test and decision rule are in its final file; the convention is section 5.
+One block for each of the study’s 45 angles (the study’s map of 45 angles, listed in `SOURCES.md`, full edition, rows 1 to 45; angles 5 and 6 share one final file). Each gives what the angle is, what works with grades, what does not, one benchmark with its source, one example, and where B2B and B2C differ. Examples marked “(illustration)” are invented to show a recipe; the rest come from the final files. Each angle’s own test and decision rule are in its final file; the convention is section 5.
 
 ### 1. Foundations: how brands grow, segmentation, positioning
 *Who the market is, how brands gain share, how to position.*
@@ -297,7 +297,7 @@ Angle 13 is a method, not a study: read a business’s own marketing record befo
 * **Does not:** “most strategies fail in execution” (estimates 7 to 90 percent); “spend X percent of revenue” (sources disagree: 7.7 against about 9.0 to 9.4 percent); cutting advertising in a recession; the 4Ps and STP as proven methods; “grow 5 to 7 percent a week”.
 * **Benchmark:** 10 points of excess share of voice went with 0.5 points of share growth a year; leaders 1.4, challengers 0.4 (Nielsen, correlational, not checked) (24 T3, C).
 * **Example:** a safety training firm’s bet: 10 plant managers, go if 3 agree a pilot by 31 March (24 T1; a decision rule chosen by the study: 3 of 10 gives 10.6 to 60.8 percent, a rate probably above about 10 percent).
-* **B2B and B2C:** the plan skeleton (24 §6, copied section by section in worksheets/00_one_page_plan.md) carries a B2B and a B2C note in every section.
+* **B2B and B2C:** the plan skeleton (24 §6, copied section by section in the full edition’s worksheet 00) carries a B2B and a B2C note in every section.
 
 ### 25. Mobile and app marketing
 *Store pages, ratings, installs, permissions and retention.*
@@ -361,7 +361,7 @@ Angle 13 is a method, not a study: read a business’s own marketing record befo
 * **Does not:** “just 1 percent of a huge market”; a population as a market; the 80 to 90 percent failure myth; Bass constants; a test’s go line used as a rate; the founder’s spreadsheet as a forecast.
 * **Benchmark:** in 2015 listed online advertising firms implied about $523 billion of 2025 revenue against an optimistic market forecast of about $466 billion (32 T8, C).
 * **Example:** a payroll tool for small charities counts registered charities with 2 to 50 staff, then those reachable through two sector bodies (32 T2).
-* **B2B and B2C:** the B2B error is assuming a budget line exists; the B2C error is taking a population for an audience. The sizing worksheet (Parts A to E, in worksheets/01_buyer.md) ends in a sufficiency line: test only if the low case could meet the need.
+* **B2B and B2C:** the B2B error is assuming a budget line exists; the B2C error is taking a population for an audience. The sizing worksheet (Parts A to E, in the full edition’s worksheet 01) ends in a sufficiency line: test only if the low case could meet the need.
 
 ### 33. Events, conferences and local presence
 *Hosted events, trade shows without a booth, local gatherings.*
@@ -608,14 +608,9 @@ Stated plainly. The study’s gap audit was written after the first 25 angles; r
 
 All in this folder unless stated; written in parallel by other writers.
 
-* **THE_BEST.md:** the strongest techniques across all of marketing, ranked by evidence and by use to a small venture.
-* **INDEX.md:** every technique by the problem it solves (no one finds us; they come and leave; they like it and do not buy; an institution will not sign; we cannot tell what works).
-* **HANDBOOK.md:** the universal operating system for any product, from research to measurement, with a B2B and a B2C track and angle 24’s plan skeleton.
-* **worksheets/:** fill in templates for each step, so the method runs without a marketer.
 * **TEST_PROTOCOL.md:** how a concept is tested before money is spent, from angle 22 (section 5 above in working form).
 * **AUDIT_LENS.md:** how to audit an existing marketing programme against the study.
 * **IDEA_ENGINE.md:** how to develop new marketing ideas from the evidence.
 * **MYTHS.md:** the famous claims the evidence does not support, with the numbers.
 * **BENCHMARKS.md:** every benchmark with source, sample, year and definition.
-* **GLOSSARY.md:** plain definitions of every term used here.
-* **Not here:** the 43 final, checked ranking files (angle 13 has none; angles 5 and 6 share one), with notes and check tables. They are not in this plugin; `SOURCES.md` lists their techniques and sources.
+* **Not here:** the 43 final, checked ranking files (angle 13 has none; angles 5 and 6 share one), with notes and check tables. They are not in this plugin. The full edition on GitHub adds the list of techniques and sources, the handbook, the worksheets, the index and the glossary.
